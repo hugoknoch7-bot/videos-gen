@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+  <head><meta charset="utf-8"/><title>Open App Link</title></head>
+  <body style="font-family:Arial,Helvetica,sans-serif;padding:20px;">
+    <h2>Abra seu app</h2>
+    <p>Cole o link do seu app abaixo e ele abrirá em uma nova guia:</p>
+    <input id="link" type="url" placeholder="https://seu-app.example.com" style="width:80%;padding:8px"/>
+    <button id="open" style="padding:8px 12px;margin-left:8px">Abrir</button>
+    <script>
+      document.getElementById('open').addEventListener('click', ()=>{
+        const url = document.getElementById('link').value.trim();
+        if(!url){ alert('Cole um link válido'); return; }
+        window.open(url, '_blank');
+      });
+    </script>
+  </body>
+</html>
